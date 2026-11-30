@@ -46,3 +46,6 @@
   .spotify-player iframe{height:152px}
   .footer-note{display:block;line-height:1.7}
 }
+
+/* Botones para avanzar entre secciones */
+.section-next-wrap{display:flex;justify-content:center;margin:38px auto 0}
